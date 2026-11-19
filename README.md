@@ -8,4 +8,4 @@ The `website/` folder is the root of the conference website repository. In **Set
 
 ## Banner
 
-The banner in `campus-illustration.jpg` is an AI-generated illustration inspired by Princeton’s collegiate Gothic architecture. To change the banner, replace this file or update the image path and dimensions in `index.html`.
+The homepage uses the full color photochrom print *Nassau Hall, Princeton University* (Detroit Photographic Co., c. 1903), saved as `nassau-hall-1903.jpg`. The title and date sit beside the print on desktop and above it on mobile. Update the date in both the banner and the conference details in `index.html`. [Library of Congress catalog record](https://www.loc.gov/item/2008679655/)
