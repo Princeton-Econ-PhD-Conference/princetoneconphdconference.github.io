@@ -63,17 +63,26 @@ nav a { padding: .62rem 0; text-decoration: none; font-size: .96rem; }
 nav a:hover, .footer-inner a:hover { text-decoration: underline; text-underline-offset: .3em; }
 
 .hero {
+  position: relative;
+  isolation: isolate;
   background: var(--ink);
-  color: #faf4e5;
+  color: white;
 }
-.hero-inner {
-  display: grid;
-  grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
-  align-items: center;
-  gap: clamp(1.75rem, 4vw, 4.5rem);
-  padding-block: clamp(2rem, 4vw, 3.5rem);
+.campus-art, .hero::after {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
 }
-.hero-date {
+.campus-art { object-fit: cover; object-position: 66% center; }
+.hero::after {
+  content: "";
+  background: linear-gradient(90deg, rgba(12,24,21,.93), rgba(12,24,21,.83) 31%, rgba(12,24,21,.43) 61%, rgba(12,24,21,.08)),
+              linear-gradient(0deg, rgba(9,16,13,.48), transparent 25%);
+}
+.hero-inner { padding-block: clamp(4.75rem, 8vw, 7.75rem); }
+.location {
   display: flex;
   align-items: center;
   gap: .8rem;
@@ -82,23 +91,13 @@ nav a:hover, .footer-inner a:hover { text-decoration: underline; text-underline-
   text-transform: uppercase;
   font-weight: 600;
 }
-.hero-date::before { content: ""; width: 2rem; height: 2px; background: var(--orange); }
+.location::before { content: ""; width: 2rem; height: 2px; background: var(--orange); }
 h1 {
   margin: 1.2rem 0 1.8rem;
-  font-size: clamp(2.6rem, 4.65vw, 4.5rem);
+  font-size: clamp(3rem, 6.15vw, 6rem);
   line-height: 1.04;
   letter-spacing: -.047em;
 }
-.campus-print { margin: 0; }
-.campus-print img { display: block; width: 100%; height: auto; }
-.campus-print figcaption {
-  margin-top: .5rem;
-  color: #d8d4c8;
-  font: italic .95rem/1.4 var(--serif);
-  text-align: right;
-}
-.campus-print a { text-underline-offset: .18em; }
-.campus-print a:focus-visible { outline-color: white; }
 .button {
   display: inline-block;
   padding: .75rem 1.25rem;
@@ -151,8 +150,7 @@ footer { margin-top: 2rem; color: white; background: var(--ink); }
   .overview, .info-row { grid-template-columns: 1fr; }
   .overview { gap: 2rem; }
   .info-row { gap: .7rem; }
-  .hero-inner { grid-template-columns: 1fr; gap: 2rem; }
-  .campus-print { width: min(100%, 32rem); justify-self: center; }
+  .hero::after { background: linear-gradient(90deg, rgba(12,24,21,.88), rgba(12,24,21,.5)), linear-gradient(0deg, rgba(9,16,13,.5), transparent 30%); }
 }
 @media (max-width: 25rem) {
   nav { gap: .15rem .9rem; }
