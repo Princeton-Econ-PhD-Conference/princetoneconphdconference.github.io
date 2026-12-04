@@ -8,4 +8,4 @@ The `website/` folder is the root of the conference website repository. In **Set
 
 ## Banner
 
-The header places `nassau-hall-banner.jpg` beside the conference title on wide screens and below it on phones. The photo’s proportions and framing are set in `styles.css`.
+The header uses a web-sized copy of the East Pyne photograph, `east-pyne-banner.jpg`. To change the photo, update the background image in `styles.css`. The title, date, and padding determine the banner height.

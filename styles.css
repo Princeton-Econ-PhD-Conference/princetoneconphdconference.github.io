@@ -31,51 +31,23 @@ a:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
 }
 .skip-link:focus { transform: none; }
 
-h1 { font: 400 clamp(2.1rem, 4.1vw, 3.65rem)/1.06 var(--serif); letter-spacing: -.035em; }
-.banner h1 span { font-style: italic; }
-.banner p { margin-top: 1rem; font: 400 1rem/1.5 var(--sans); }
-.banner time { font-weight: 600; }
+.banner {
+  padding: clamp(1.25rem, 3vw, 2.5rem) 1rem;
+  border-top: .25rem solid #e77500;
+  text-align: center;
+}
 @media screen {
   .banner {
-    border-top: .25rem solid #e77500;
-    background: var(--ink);
-    color: #fffaf4;
-  }
-  .banner-inner {
-    width: min(72rem, 92%);
-    margin-inline: auto;
-    padding-block: clamp(1.25rem, 2.2vw, 2rem);
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
-    gap: clamp(1.5rem, 3vw, 3rem);
-    align-items: center;
-  }
-  .banner-inner::after {
-    content: "";
-    width: 100%;
-    aspect-ratio: 2 / 1;
-    background: url("nassau-hall-banner.jpg") center 38% / cover no-repeat;
-  }
-  .banner p::before {
-    content: "";
-    display: block;
-    width: 2.5rem;
-    height: 2px;
-    margin-bottom: .8rem;
-    background: #e79751;
+    color: white;
+    background-color: var(--ink);
+    background-image: linear-gradient(90deg, rgb(24 22 19 / 45%), rgb(24 22 19 / 75%) 50%, rgb(24 22 19 / 45%)), url("east-pyne-banner.jpg");
+    background-position: center 45%;
+    background-size: cover;
+    background-repeat: no-repeat;
   }
 }
-@media screen and (max-width: 44rem) {
-  .banner-inner {
-    width: calc(100% - 2.5rem);
-    grid-template-columns: 1fr;
-    gap: 1rem;
-  }
-  .banner-inner::after {
-    max-height: 14rem;
-    background-position: center 22%;
-  }
-}
+h1 { font: 400 clamp(2rem, 4.5vw, 3.5rem)/1.06 var(--serif); letter-spacing: -.035em; }
+.banner p { margin-top: .65rem; font: 500 1.05rem/1.45 var(--sans); }
 
 nav, footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; }
 nav {
