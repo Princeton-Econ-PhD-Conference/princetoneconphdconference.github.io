@@ -8,4 +8,4 @@ The `website/` folder is the root of the conference website repository. In **Set
 
 ## Banner
 
-The header uses `nassau-hall-banner.jpg`. Its background position in `styles.css` keeps the tower tip in view. The title, date, and padding determine the banner height.
+The header places `nassau-hall-banner.jpg` beside the conference title on wide screens and below it on phones. The photo’s proportions and framing are set in `styles.css`.
