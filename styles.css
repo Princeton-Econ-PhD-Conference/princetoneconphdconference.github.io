@@ -138,6 +138,10 @@ dd, .info-row p { color: var(--body); }
 }
 .info-row h2 { font-size: clamp(1.6rem, 2.5vw, 2.1rem); }
 .info-row p { max-width: 58ch; font-size: 1.05rem; }
+.section-copy > * + * { margin-top: 1rem; }
+.section-copy a { overflow-wrap: anywhere; text-underline-offset: .16em; }
+.organizers { padding-left: 1.25rem; margin-bottom: 0; }
+.organizers li + li { margin-top: .35rem; }
 
 footer { margin-top: 2rem; color: white; background: var(--ink); }
 .footer-inner { padding-block: 1.65rem; font-size: .9rem; }
