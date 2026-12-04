@@ -8,4 +8,4 @@ The `website/` folder is the root of the conference website repository. In **Set
 
 ## Banner
 
-The header uses a web-sized copy of the East Pyne photograph, `east-pyne-banner.jpg`. To change the photo, update the background image in `styles.css`. The title, date, and padding determine the banner height.
+The header uses `nassau-hall-banner.jpg`. Its background position in `styles.css` keeps the tower tip in view. The title, date, and padding determine the banner height.
