@@ -8,4 +8,4 @@ The `website/` folder is the root of the conference website repository. In **Set
 
 ## Banner
 
-The banner in `campus-illustration.jpg` is an AI-generated illustration inspired by Princeton’s collegiate Gothic architecture. To change the banner, replace this file or update the image path and dimensions in `index.html`.
+The header uses a web-sized copy of the East Pyne photograph, `east-pyne-banner.jpg`. To change the photo, update the background image in `styles.css`. The title, date, and padding determine the banner height.
